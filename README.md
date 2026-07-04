@@ -9,11 +9,11 @@ A luxury, high-converting, fully responsive gym landing page built with **HTML5*
 ```
 PowerHouse/
 ├── index.html          # Main landing page (all 14 sections)
-├── css/
-│   └── style.css       # Custom styles, animations, design tokens
-├── js/
-│   └── script.js       # All interactivity (vanilla JS, no dependencies)
-├── assets/
+│
+├── style.css       # Custom styles, animations, design tokens
+│
+├── script.js       # All interactivity (vanilla JS, no dependencies)
+│
 │   └── images/         # Place a favicon.png here (see Images section)
 └── README.md
 ```
