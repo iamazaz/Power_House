@@ -1,0 +1,769 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- ============ PRIMARY SEO ============ -->
+  <title>PowerHouse Fitness | Premium Strength &amp; Performance Gym</title>
+  <meta name="description" content="PowerHouse Fitness is a premium strength and performance gym offering elite coaching, personalized programs, and a luxury training environment. Start your transformation today." />
+  <meta name="keywords" content="gym, fitness, personal training, strength training, crossfit, weight loss, premium gym, PowerHouse Fitness" />
+  <meta name="author" content="PowerHouse Fitness" />
+  <link rel="canonical" href="https://www.powerhousefitness.com/" />
+
+  <!-- ============ OPEN GRAPH ============ -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="PowerHouse Fitness | Premium Strength & Performance Gym" />
+  <meta property="og:description" content="Elite coaching. Personalized programs. A luxury training environment built for real results." />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=1200&auto=format&fit=crop" />
+  <meta property="og:url" content="https://www.powerhousefitness.com/" />
+  <meta property="og:site_name" content="PowerHouse Fitness" />
+
+  <!-- ============ TWITTER CARD ============ -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="PowerHouse Fitness | Premium Strength & Performance Gym" />
+  <meta name="twitter:description" content="Elite coaching. Personalized programs. A luxury training environment built for real results." />
+  <meta name="twitter:image" content="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=1200&auto=format&fit=crop" />
+
+  <!-- ============ FAVICON ============ -->
+  <link rel="icon" type="image/png" href="assets/images/favicon.png" />
+
+  <!-- ============ FONTS ============ -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <!-- ============ TAILWIND CDN ============ -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            bg: '#09090B',
+            card: '#18181B',
+            border: '#27272A',
+            accent: '#84CC16',
+          },
+          fontFamily: {
+            display: ['Outfit', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <!-- ============ CUSTOM STYLES ============ -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- ============ SCHEMA.ORG — FITNESS CENTER ============ -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ExerciseGym",
+    "name": "PowerHouse Fitness",
+    "image": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=1200&auto=format&fit=crop",
+    "description": "Premium strength and performance gym offering elite coaching, personalized programs, and a luxury training environment.",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "128 Iron Avenue",
+      "addressLocality": "Los Angeles",
+      "addressRegion": "CA",
+      "postalCode": "90015",
+      "addressCountry": "US"
+    },
+    "telephone": "+1-555-010-2024",
+    "priceRange": "$$",
+    "openingHours": "Mo-Su 05:00-23:00"
+  }
+  </script>
+</head>
+
+<body class="bg-bg text-white font-display antialiased">
+
+  <!-- ============================================================
+       SCROLL PROGRESS BAR
+  ============================================================= -->
+  <div id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- ============================================================
+       NAVBAR
+  ============================================================= -->
+  <header id="navbar" class="fixed top-0 left-0 w-full z-50">
+    <nav class="max-w-7xl mx-auto flex items-center justify-between px-6 lg:px-10 py-4" aria-label="Primary navigation">
+
+      <!-- Logo -->
+      <a href="#home" class="flex items-center gap-2 text-xl font-bold tracking-tight">
+        <span class="w-9 h-9 rounded-lg bg-accent text-bg flex items-center justify-center font-black">P</span>
+        <span>POWER<span class="text-accent">HOUSE</span></span>
+      </a>
+
+      <!-- Desktop Links -->
+      <ul class="hidden lg:flex items-center gap-10 text-sm font-medium">
+        <li><a href="#home" class="nav-link">Home</a></li>
+        <li><a href="#programs" class="nav-link">Programs</a></li>
+        <li><a href="#trainers" class="nav-link">Trainers</a></li>
+        <li><a href="#pricing" class="nav-link">Pricing</a></li>
+        <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <!-- CTA + Hamburger -->
+      <div class="flex items-center gap-4">
+        <a href="#pricing" class="btn-primary hidden lg:inline-block px-6 py-2.5 rounded-full text-sm">Join Now</a>
+
+        <button id="hamburger-btn" class="lg:hidden flex flex-col justify-center items-center w-10 h-10 gap-1.5" aria-label="Toggle menu" aria-expanded="false">
+          <span class="hamburger-line line-1 w-6 h-0.5 bg-white block"></span>
+          <span class="hamburger-line line-2 w-6 h-0.5 bg-white block"></span>
+          <span class="hamburger-line line-3 w-6 h-0.5 bg-white block"></span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="lg:hidden bg-bg/95 backdrop-blur-md border-t border-border">
+      <ul class="flex flex-col px-6 py-4 gap-4 text-sm font-medium">
+        <li><a href="#home" class="nav-link block">Home</a></li>
+        <li><a href="#programs" class="nav-link block">Programs</a></li>
+        <li><a href="#trainers" class="nav-link block">Trainers</a></li>
+        <li><a href="#pricing" class="nav-link block">Pricing</a></li>
+        <li><a href="#testimonials" class="nav-link block">Testimonials</a></li>
+        <li><a href="#contact" class="nav-link block">Contact</a></li>
+        <li><a href="#pricing" class="btn-primary inline-block text-center px-6 py-2.5 rounded-full">Join Now</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============================================================
+         1. HERO SECTION
+    ============================================================= -->
+    <section id="home" class="relative min-h-screen flex items-center hero-bg overflow-hidden">
+      <div class="floating-shape shape-1 parallax-el" aria-hidden="true"></div>
+      <div class="floating-shape shape-2 parallax-el" aria-hidden="true"></div>
+
+      <div class="max-w-7xl mx-auto px-6 lg:px-10 pt-32 pb-24 w-full relative z-10">
+        <p class="section-eyebrow reveal reveal-up">Premium Strength &amp; Performance</p>
+
+        <h1 class="mt-5 text-5xl sm:text-6xl lg:text-7xl xl:text-8xl font-black leading-[1.05] max-w-4xl reveal reveal-up delay-1">
+          Forge a body <br class="hidden sm:block" />
+          built for <span class="text-gradient">greatness.</span>
+        </h1>
+
+        <p class="mt-6 text-base sm:text-lg text-zinc-300 max-w-xl reveal reveal-up delay-2">
+          Elite coaching, science-backed programs, and a training environment engineered for people who refuse to settle for average. Your transformation starts here.
+        </p>
+
+        <div class="mt-10 flex flex-col sm:flex-row gap-4 reveal reveal-up delay-3">
+          <a href="#pricing" class="btn-primary text-center px-8 py-4 rounded-full">Start Free Trial</a>
+          <a href="#programs" class="btn-outline text-center px-8 py-4 rounded-full">Explore Programs</a>
+        </div>
+
+        <!-- Floating Stats -->
+        <div class="mt-16 grid grid-cols-2 sm:grid-cols-4 gap-4 max-w-3xl reveal reveal-up delay-4">
+          <div class="stat-float rounded-2xl p-5">
+            <p class="text-2xl sm:text-3xl font-bold" data-counter="4200" data-suffix="+">0</p>
+            <p class="text-xs text-zinc-400 mt-1">Active Members</p>
+          </div>
+          <div class="stat-float rounded-2xl p-5">
+            <p class="text-2xl sm:text-3xl font-bold" data-counter="38" data-suffix="+">0</p>
+            <p class="text-xs text-zinc-400 mt-1">Expert Coaches</p>
+          </div>
+          <div class="stat-float rounded-2xl p-5">
+            <p class="text-2xl sm:text-3xl font-bold" data-counter="12" data-suffix="+">0</p>
+            <p class="text-xs text-zinc-400 mt-1">Years Running</p>
+          </div>
+          <div class="stat-float rounded-2xl p-5">
+            <p class="text-2xl sm:text-3xl font-bold" data-counter="26" data-suffix="+">0</p>
+            <p class="text-xs text-zinc-400 mt-1">Awards Won</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Scroll Indicator -->
+      <div class="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 z-10" aria-hidden="true">
+        <span class="scroll-indicator"></span>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         2. TRUSTED BRANDS
+    ============================================================= -->
+    <section aria-label="Trusted brands" class="py-16 border-b border-border">
+      <div class="max-w-7xl mx-auto px-6 lg:px-10">
+        <p class="text-center text-xs tracking-[0.3em] uppercase text-zinc-500 mb-10 reveal reveal-up">Trusted &amp; Featured By</p>
+        <div class="grid grid-cols-3 sm:grid-cols-6 gap-8 items-center">
+          <div class="brand-logo reveal reveal-zoom flex justify-center"><span class="text-2xl font-bold">NIKE</span></div>
+          <div class="brand-logo reveal reveal-zoom delay-1 flex justify-center"><span class="text-2xl font-bold">GYMSHARK</span></div>
+          <div class="brand-logo reveal reveal-zoom delay-2 flex justify-center"><span class="text-2xl font-bold">TECHNOGYM</span></div>
+          <div class="brand-logo reveal reveal-zoom delay-3 flex justify-center"><span class="text-2xl font-bold">REEBOK</span></div>
+          <div class="brand-logo reveal reveal-zoom delay-4 flex justify-center"><span class="text-2xl font-bold">PUMA</span></div>
+          <div class="brand-logo reveal reveal-zoom flex justify-center"><span class="text-2xl font-bold">UNDER ARMOUR</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         3. STATISTICS
+    ============================================================= -->
+    <section aria-label="Statistics" class="py-24">
+      <div class="max-w-7xl mx-auto px-6 lg:px-10">
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-8 text-center">
+          <div class="reveal reveal-up">
+            <p class="text-4xl sm:text-5xl font-black text-accent" data-counter="4200" data-suffix="+">0</p>
+            <p class="mt-2 text-sm text-zinc-400 uppercase tracking-widest">Members</p>
+          </div>
+          <div class="reveal reveal-up delay-1">
+            <p class="text-4xl sm:text-5xl font-black text-accent" data-counter="38" data-suffix="+">0</p>
+            <p class="mt-2 text-sm text-zinc-400 uppercase tracking-widest">Coaches</p>
+          </div>
+          <div class="reveal reveal-up delay-2">
+            <p class="text-4xl sm:text-5xl font-black text-accent" data-counter="12" data-suffix="+">0</p>
+            <p class="mt-2 text-sm text-zinc-400 uppercase tracking-widest">Years</p>
+          </div>
+          <div class="reveal reveal-up delay-3">
+            <p class="text-4xl sm:text-5xl font-black text-accent" data-counter="26" data-suffix="+">0</p>
+            <p class="mt-2 text-sm text-zinc-400 uppercase tracking-widest">Awards</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         4. WHY CHOOSE US
+    ============================================================= -->
+    <section aria-label="Why choose us" class="py-24 bg-card/40 border-y border-border">
+      <div class="max-w-7xl mx-auto px-6 lg:px-10">
+        <div class="max-w-2xl mx-auto text-center mb-16">
+          <p class="section-eyebrow reveal reveal-up">Why PowerHouse</p>
+          <h2 class="mt-4 text-3xl sm:text-4xl lg:text-5xl font-black reveal reveal-up delay-1">Built different. Built for results.</h2>
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <!-- Card 1 -->
+          <div class="card card-glow reveal reveal-up rounded-2xl p-8">
+            <div class="w-12 h-12 rounded-xl bg-accent/10 flex items-center justify-center mb-6">
+              <svg class="w-6 h-6 text-accent" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+            </div>
+            <h3 class="text-lg font-bold mb-2">Elite Coaching</h3>
+            <p class="text-sm text-zinc-400 leading-relaxed">Certified coaches design programs around your goals, not the other way around.</p>
+          </div>
+          <!-- Card 2 -->
+          <div class="card card-glow reveal reveal-up delay-1 rounded-2xl p-8">
+            <div class="w-12 h-12 rounded-xl bg-accent/10 flex items-center justify-center mb-6">
+              <svg class="w-6 h-6 text-accent" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+            </div>
+            <h3 class="text-lg font-bold mb-2">Modern Equipment</h3>
+            <p class="text-sm text-zinc-400 leading-relaxed">Premium, regularly serviced equipment across every training discipline.</p>
+          </div>
+          <!-- Card 3 -->
+          <div class="card card-glow reveal reveal-up delay-2 rounded-2xl p-8">
+            <div class="w-12 h-12 rounded-xl bg-accent/10 flex items-center justify-center mb-6">
+              <svg class="w-6 h-6 text-accent" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V6m0 12v-2m9-4a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+            </div>
+            <h3 class="text-lg font-bold mb-2">Flexible Plans</h3>
+            <p class="text-sm text-zinc-400 leading-relaxed">Month-to-month or annual — pause, upgrade, or cancel with zero hassle.</p>
+          </div>
+          <!-- Card 4 -->
+          <div class="card card-glow reveal reveal-up delay-3 rounded-2xl p-8">
+            <div class="w-12 h-12 rounded-xl bg-accent/10 flex items-center justify-center mb-6">
+              <svg class="w-6 h-6 text-accent" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a4 4 0 00-3-3.87M9 20H4v-2a4 4 0 013-3.87m6-1.13a4 4 0 10-4-4 4 4 0 004 4zm6 0a4 4 0 10-4-4"/></svg>
+            </div>
+            <h3 class="text-lg font-bold mb-2">Real Community</h3>
+            <p class="text-sm text-zinc-400 leading-relaxed">Train alongside people who push you further — accountability built in.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         5. PROGRAMS
+    ============================================================= -->
+    <section id="programs" aria-label="Programs" class="py-24">
+      <div class="max-w-7xl mx-auto px-6 lg:px-10">
+        <div class="max-w-2xl mb-16">
+          <p class="section-eyebrow reveal reveal-up">Our Programs</p>
+          <h2 class="mt-4 text-3xl sm:text-4xl lg:text-5xl font-black reveal reveal-up delay-1">Pick your path to progress.</h2>
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <!-- Program 1 -->
+          <article class="program-card card rounded-2xl overflow-hidden reveal reveal-up">
+            <div class="program-media h-56">
+              <img class="lazy-img w-full h-full object-cover" loading="lazy"
+                src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?q=80&w=800&auto=format&fit=crop"
+                alt="Athlete performing a barbell strength training lift" />
+            </div>
+            <div class="p-6">
+              <h3 class="text-lg font-bold mb-2">Strength</h3>
+              <p class="text-sm text-zinc-400 mb-4">Build raw power with progressive overload programming.</p>
+              <a href="#pricing" class="text-accent text-sm font-semibold inline-flex items-center gap-1 hover:gap-2 transition-all">Learn more →</a>
+            </div>
+          </article>
+          <!-- Program 2 -->
+          <article class="program-card card rounded-2xl overflow-hidden reveal reveal-up delay-1">
+            <div class="program-media h-56">
+              <img class="lazy-img w-full h-full object-cover" loading="lazy"
+                src="https://images.unsplash.com/photo-1538805060514-97d9cc17730c?q=80&w=800&auto=format&fit=crop"
+                alt="Group cardio training session on treadmills" />
+            </div>
+            <div class="p-6">
+              <h3 class="text-lg font-bold mb-2">Cardio</h3>
+              <p class="text-sm text-zinc-400 mb-4">High-output conditioning to boost stamina and heart health.</p>
+              <a href="#pricing" class="text-accent text-sm font-semibold inline-flex items-center gap-1 hover:gap-2 transition-all">Learn more →</a>
+            </div>
+          </article>
+          <!-- Program 3 -->
+          <article class="program-card card rounded-2xl overflow-hidden reveal reveal-up delay-2">
+            <div class="program-media h-56">
+              <img class="lazy-img w-full h-full object-cover" loading="lazy"
+                src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?q=80&w=800&auto=format&fit=crop"
+                alt="Person training for weight loss with functional exercises" />
+            </div>
+            <div class="p-6">
+              <h3 class="text-lg font-bold mb-2">Weight Loss</h3>
+              <p class="text-sm text-zinc-400 mb-4">Structured fat-loss programming paired with nutrition coaching.</p>
+              <a href="#pricing" class="text-accent text-sm font-semibold inline-flex items-center gap-1 hover:gap-2 transition-all">Learn more →</a>
+            </div>
+          </article>
+          <!-- Program 4 -->
+          <article class="program-card card rounded-2xl overflow-hidden reveal reveal-up delay-3">
+            <div class="program-media h-56">
+              <img class="lazy-img w-full h-full object-cover" loading="lazy"
+                src="https://images.unsplash.com/photo-1517964603305-4c89a1c1ad39?q=80&w=800&auto=format&fit=crop"
+                alt="Athlete performing a CrossFit style kettlebell workout" />
+            </div>
+            <div class="p-6">
+              <h3 class="text-lg font-bold mb-2">CrossFit</h3>
+              <p class="text-sm text-zinc-400 mb-4">Varied, high-intensity functional training in a team setting.</p>
+              <a href="#pricing" class="text-accent text-sm font-semibold inline-flex items-center gap-1 hover:gap-2 transition-all">Learn more →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         6. TRANSFORMATION SECTION
+    ============================================================= -->
+    <section aria-label="Transformations" class="py-24 bg-card/40 border-y border-border">
+      <div class="max-w-7xl mx-auto px-6 lg:px-10 grid lg:grid-cols-2 gap-14 items-center">
+        <div class="reveal reveal-left">
+          <p class="section-eyebrow">Real Transformations</p>
+          <h2 class="mt-4 text-3xl sm:text-4xl lg:text-5xl font-black">Drag the slider. See the difference.</h2>
+          <p class="mt-5 text-zinc-400 leading-relaxed max-w-md">
+            Every transformation starts with a plan and a coach who holds you accountable. This is 16 weeks of consistent training and nutrition guidance.
+          </p>
+
+          <div class="mt-8 flex items-center gap-6">
+            <div>
+              <p class="text-3xl font-black text-accent">-18<span class="text-lg">kg</span></p>
+              <p class="text-xs text-zinc-500 uppercase tracking-widest mt-1">Body Fat Lost</p>
+            </div>
+            <div class="w-px h-10 bg-border"></div>
+            <div>
+              <p class="text-3xl font-black text-accent">16<span class="text-lg">wks</span></p>
+              <p class="text-xs text-zinc-500 uppercase tracking-widest mt-1">Program Length</p>
+            </div>
+          </div>
+
+          <a href="#pricing" class="btn-primary inline-block mt-10 px-8 py-4 rounded-full">Start Your Transformation</a>
+        </div>
+
+        <div class="reveal reveal-right">
+          <div id="compare-wrap" class="compare-wrap rounded-2xl h-[420px] border border-border">
+            <img class="w-full h-full object-cover" loading="lazy"
+              src="https://images.unsplash.com/photo-1571731956672-f2b94d7dd0cb?q=80&w=900&auto=format&fit=crop"
+              alt="Before transformation photo of a client" />
+            <div id="compare-after" class="compare-after">
+              <img
+                src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?q=80&w=900&auto=format&fit=crop"
+                alt="After transformation photo of a client showing visible results" />
+            </div>
+            <div id="compare-handle" class="compare-handle" aria-hidden="true">
+              <svg class="w-5 h-5 text-bg" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8 9l-4 4 4 4m8-12l4 4-4 4"/></svg>
+            </div>
+          </div>
+          <p class="text-center text-xs text-zinc-500 mt-3">Drag to compare — Before / After</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         7. TRAINERS
+    ============================================================= -->
+    <section id="trainers" aria-label="Trainers" class="py-24">
+      <div class="max-w-7xl mx-auto px-6 lg:px-10">
+        <div class="max-w-2xl mx-auto text-center mb-16">
+          <p class="section-eyebrow reveal reveal-up">Meet The Team</p>
+          <h2 class="mt-4 text-3xl sm:text-4xl lg:text-5xl font-black reveal reveal-up delay-1">Coaches who've done the work.</h2>
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+          <!-- Trainer 1 -->
+          <article class="trainer-card card rounded-2xl overflow-hidden reveal reveal-up">
+            <div class="trainer-media h-80 overflow-hidden relative">
+              <img class="lazy-img w-full h-full object-cover" loading="lazy"
+                src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?q=80&w=700&auto=format&fit=crop"
+                alt="Portrait of trainer Marcus Reid" />
+              <div class="trainer-social absolute bottom-4 left-1/2 -translate-x-1/2 flex gap-3">
+                <a href="#" aria-label="Marcus Reid on Instagram" class="w-9 h-9 rounded-full bg-bg/80 flex items-center justify-center hover:bg-accent hover:text-bg transition-colors">IG</a>
+                <a href="#" aria-label="Marcus Reid on LinkedIn" class="w-9 h-9 rounded-full bg-bg/80 flex items-center justify-center hover:bg-accent hover:text-bg transition-colors">IN</a>
+              </div>
+            </div>
+            <div class="p-6 text-center">
+              <h3 class="text-lg font-bold">Marcus Reid</h3>
+              <p class="text-xs text-accent uppercase tracking-widest mt-1">Strength &amp; Conditioning</p>
+            </div>
+          </article>
+          <!-- Trainer 2 -->
+          <article class="trainer-card card rounded-2xl overflow-hidden reveal reveal-up delay-1">
+            <div class="trainer-media h-80 overflow-hidden relative">
+              <img class="lazy-img w-full h-full object-cover" loading="lazy"
+                src="https://images.unsplash.com/photo-1594381898411-846e7d193883?q=80&w=700&auto=format&fit=crop"
+                alt="Portrait of trainer Elena Cruz" />
+              <div class="trainer-social absolute bottom-4 left-1/2 -translate-x-1/2 flex gap-3">
+                <a href="#" aria-label="Elena Cruz on Instagram" class="w-9 h-9 rounded-full bg-bg/80 flex items-center justify-center hover:bg-accent hover:text-bg transition-colors">IG</a>
+                <a href="#" aria-label="Elena Cruz on LinkedIn" class="w-9 h-9 rounded-full bg-bg/80 flex items-center justify-center hover:bg-accent hover:text-bg transition-colors">IN</a>
+              </div>
+            </div>
+            <div class="p-6 text-center">
+              <h3 class="text-lg font-bold">Elena Cruz</h3>
+              <p class="text-xs text-accent uppercase tracking-widest mt-1">CrossFit &amp; Mobility</p>
+            </div>
+          </article>
+          <!-- Trainer 3 -->
+          <article class="trainer-card card rounded-2xl overflow-hidden reveal reveal-up delay-2">
+            <div class="trainer-media h-80 overflow-hidden relative">
+              <img class="lazy-img w-full h-full object-cover" loading="lazy"
+                src="https://images.unsplash.com/photo-1567013127542-490d757e51fc?q=80&w=700&auto=format&fit=crop"
+                alt="Portrait of trainer Jason Blake" />
+              <div class="trainer-social absolute bottom-4 left-1/2 -translate-x-1/2 flex gap-3">
+                <a href="#" aria-label="Jason Blake on Instagram" class="w-9 h-9 rounded-full bg-bg/80 flex items-center justify-center hover:bg-accent hover:text-bg transition-colors">IG</a>
+                <a href="#" aria-label="Jason Blake on LinkedIn" class="w-9 h-9 rounded-full bg-bg/80 flex items-center justify-center hover:bg-accent hover:text-bg transition-colors">IN</a>
+              </div>
+            </div>
+            <div class="p-6 text-center">
+              <h3 class="text-lg font-bold">Jason Blake</h3>
+              <p class="text-xs text-accent uppercase tracking-widest mt-1">Nutrition &amp; Weight Loss</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         8. PRICING
+    ============================================================= -->
+    <section id="pricing" aria-label="Pricing" class="py-24 bg-card/40 border-y border-border">
+      <div class="max-w-7xl mx-auto px-6 lg:px-10">
+        <div class="max-w-2xl mx-auto text-center mb-16">
+          <p class="section-eyebrow reveal reveal-up">Membership</p>
+          <h2 class="mt-4 text-3xl sm:text-4xl lg:text-5xl font-black reveal reveal-up delay-1">Plans built to fit your ambition.</h2>
+        </div>
+
+        <div class="grid lg:grid-cols-3 gap-8 items-start">
+          <!-- Starter -->
+          <div class="pricing-card card rounded-2xl p-8 reveal reveal-up">
+            <h3 class="text-sm uppercase tracking-widest text-zinc-400">Starter</h3>
+            <p class="mt-4 text-4xl font-black">$29<span class="text-base font-medium text-zinc-500">/mo</span></p>
+            <p class="mt-2 text-sm text-zinc-500">For those just getting started.</p>
+            <ul class="mt-8 space-y-3 text-sm text-zinc-300">
+              <li class="flex gap-3"><span class="text-accent">✓</span> Gym floor access</li>
+              <li class="flex gap-3"><span class="text-accent">✓</span> 2 group classes / week</li>
+              <li class="flex gap-3"><span class="text-accent">✓</span> Locker room access</li>
+              <li class="flex gap-3 text-zinc-600"><span>✕</span> Personal coaching</li>
+              <li class="flex gap-3 text-zinc-600"><span>✕</span> Nutrition plan</li>
+            </ul>
+            <a href="#contact" class="btn-outline block text-center mt-8 py-3.5 rounded-full">Choose Starter</a>
+          </div>
+
+          <!-- Pro (Featured) -->
+          <div class="pricing-card featured card rounded-2xl p-8 relative reveal reveal-up delay-1">
+            <span class="absolute -top-4 left-1/2 -translate-x-1/2 bg-accent text-bg text-xs font-bold px-4 py-1.5 rounded-full">MOST POPULAR</span>
+            <h3 class="text-sm uppercase tracking-widest text-zinc-400">Pro</h3>
+            <p class="mt-4 text-4xl font-black">$59<span class="text-base font-medium text-zinc-500">/mo</span></p>
+            <p class="mt-2 text-sm text-zinc-500">For consistent, serious training.</p>
+            <ul class="mt-8 space-y-3 text-sm text-zinc-300">
+              <li class="flex gap-3"><span class="text-accent">✓</span> Unlimited gym access</li>
+              <li class="flex gap-3"><span class="text-accent">✓</span> Unlimited group classes</li>
+              <li class="flex gap-3"><span class="text-accent">✓</span> 2 personal coaching sessions</li>
+              <li class="flex gap-3"><span class="text-accent">✓</span> Custom nutrition plan</li>
+              <li class="flex gap-3 text-zinc-600"><span>✕</span> 1-on-1 coach hotline</li>
+            </ul>
+            <a href="#contact" class="btn-primary block text-center mt-8 py-3.5 rounded-full">Choose Pro</a>
+          </div>
+
+          <!-- Elite -->
+          <div class="pricing-card card rounded-2xl p-8 reveal reveal-up delay-2">
+            <h3 class="text-sm uppercase tracking-widest text-zinc-400">Elite</h3>
+            <p class="mt-4 text-4xl font-black">$99<span class="text-base font-medium text-zinc-500">/mo</span></p>
+            <p class="mt-2 text-sm text-zinc-500">For those chasing peak performance.</p>
+            <ul class="mt-8 space-y-3 text-sm text-zinc-300">
+              <li class="flex gap-3"><span class="text-accent">✓</span> Everything in Pro</li>
+              <li class="flex gap-3"><span class="text-accent">✓</span> Weekly 1-on-1 coaching</li>
+              <li class="flex gap-3"><span class="text-accent">✓</span> Recovery suite access</li>
+              <li class="flex gap-3"><span class="text-accent">✓</span> Priority booking</li>
+              <li class="flex gap-3"><span class="text-accent">✓</span> Direct coach hotline</li>
+            </ul>
+            <a href="#contact" class="btn-outline block text-center mt-8 py-3.5 rounded-full">Choose Elite</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         9. TESTIMONIALS
+    ============================================================= -->
+    <section id="testimonials" aria-label="Testimonials" class="py-24 overflow-hidden">
+      <div class="max-w-4xl mx-auto px-6 lg:px-10">
+        <div class="text-center mb-16">
+          <p class="section-eyebrow reveal reveal-up">Testimonials</p>
+          <h2 class="mt-4 text-3xl sm:text-4xl lg:text-5xl font-black reveal reveal-up delay-1">Trusted by thousands of members.</h2>
+        </div>
+
+        <div class="relative reveal reveal-zoom">
+          <div class="overflow-hidden rounded-2xl">
+            <div id="testimonial-track" class="flex">
+              <!-- Slide 1 -->
+              <div class="min-w-full card rounded-2xl p-10 text-center">
+                <div class="flex justify-center gap-1 text-accent mb-5" aria-label="5 out of 5 stars">★★★★★</div>
+                <p class="text-lg text-zinc-300 leading-relaxed">"PowerHouse completely changed how I train. The coaches actually pay attention and the programming gets results — I've never felt stronger."</p>
+                <div class="mt-6 flex items-center justify-center gap-3">
+                  <img class="w-12 h-12 rounded-full object-cover" loading="lazy" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=200&auto=format&fit=crop" alt="Portrait of member Sarah Nolan" />
+                  <div class="text-left">
+                    <p class="font-semibold text-sm">Sarah Nolan</p>
+                    <p class="text-xs text-zinc-500">Member since 2022</p>
+                  </div>
+                </div>
+              </div>
+              <!-- Slide 2 -->
+              <div class="min-w-full card rounded-2xl p-10 text-center">
+                <div class="flex justify-center gap-1 text-accent mb-5" aria-label="5 out of 5 stars">★★★★★</div>
+                <p class="text-lg text-zinc-300 leading-relaxed">"The Elite plan is worth every dollar. Weekly 1-on-1s kept me accountable and I hit PRs I didn't think were possible."</p>
+                <div class="mt-6 flex items-center justify-center gap-3">
+                  <img class="w-12 h-12 rounded-full object-cover" loading="lazy" src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?q=80&w=200&auto=format&fit=crop" alt="Portrait of member David Osei" />
+                  <div class="text-left">
+                    <p class="font-semibold text-sm">David Osei</p>
+                    <p class="text-xs text-zinc-500">Member since 2021</p>
+                  </div>
+                </div>
+              </div>
+              <!-- Slide 3 -->
+              <div class="min-w-full card rounded-2xl p-10 text-center">
+                <div class="flex justify-center gap-1 text-accent mb-5" aria-label="5 out of 5 stars">★★★★★</div>
+                <p class="text-lg text-zinc-300 leading-relaxed">"Clean space, great energy, and a community that pushes you. My weight-loss program gave me a clear plan I actually stuck to."</p>
+                <div class="mt-6 flex items-center justify-center gap-3">
+                  <img class="w-12 h-12 rounded-full object-cover" loading="lazy" src="https://images.unsplash.com/photo-1554151228-14d9def656e4?q=80&w=200&auto=format&fit=crop" alt="Portrait of member Priya Kapoor" />
+                  <div class="text-left">
+                    <p class="font-semibold text-sm">Priya Kapoor</p>
+                    <p class="text-xs text-zinc-500">Member since 2023</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Controls -->
+          <button id="testimonial-prev" aria-label="Previous testimonial" class="hidden sm:flex absolute top-1/2 -left-14 -translate-y-1/2 w-11 h-11 rounded-full border border-border items-center justify-center hover:border-accent transition-colors">←</button>
+          <button id="testimonial-next" aria-label="Next testimonial" class="hidden sm:flex absolute top-1/2 -right-14 -translate-y-1/2 w-11 h-11 rounded-full border border-border items-center justify-center hover:border-accent transition-colors">→</button>
+
+          <div id="testimonial-dots" class="flex justify-center gap-2 mt-8"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         10. FAQ
+    ============================================================= -->
+    <section aria-label="Frequently asked questions" class="py-24 bg-card/40 border-y border-border">
+      <div class="max-w-3xl mx-auto px-6 lg:px-10">
+        <div class="text-center mb-14">
+          <p class="section-eyebrow reveal reveal-up">FAQ</p>
+          <h2 class="mt-4 text-3xl sm:text-4xl lg:text-5xl font-black reveal reveal-up delay-1">Questions? We've got answers.</h2>
+        </div>
+
+        <div class="space-y-4">
+          <div class="faq-item card rounded-2xl p-6 reveal reveal-up">
+            <button class="faq-question w-full flex items-center justify-between text-left font-semibold" aria-expanded="false">
+              Do I need a long-term contract?
+              <span class="faq-icon text-accent text-xl leading-none">+</span>
+            </button>
+            <div class="faq-answer">
+              <p class="text-sm text-zinc-400 pt-4 leading-relaxed">No. All memberships are month-to-month with no long-term lock-in. Annual plans are available at a discount if you prefer to commit upfront.</p>
+            </div>
+          </div>
+
+          <div class="faq-item card rounded-2xl p-6 reveal reveal-up delay-1">
+            <button class="faq-question w-full flex items-center justify-between text-left font-semibold" aria-expanded="false">
+              Can I freeze or cancel my membership?
+              <span class="faq-icon text-accent text-xl leading-none">+</span>
+            </button>
+            <div class="faq-answer">
+              <p class="text-sm text-zinc-400 pt-4 leading-relaxed">Yes. You can pause your membership for up to 60 days per year, and cancel anytime with 14 days' notice — no hidden fees.</p>
+            </div>
+          </div>
+
+          <div class="faq-item card rounded-2xl p-6 reveal reveal-up delay-2">
+            <button class="faq-question w-full flex items-center justify-between text-left font-semibold" aria-expanded="false">
+              Is personal coaching included?
+              <span class="faq-icon text-accent text-xl leading-none">+</span>
+            </button>
+            <div class="faq-answer">
+              <p class="text-sm text-zinc-400 pt-4 leading-relaxed">Pro and Elite plans include personal coaching sessions each month. Starter members can add coaching sessions individually at any time.</p>
+            </div>
+          </div>
+
+          <div class="faq-item card rounded-2xl p-6 reveal reveal-up delay-3">
+            <button class="faq-question w-full flex items-center justify-between text-left font-semibold" aria-expanded="false">
+              What are your opening hours?
+              <span class="faq-icon text-accent text-xl leading-none">+</span>
+            </button>
+            <div class="faq-answer">
+              <p class="text-sm text-zinc-400 pt-4 leading-relaxed">We're open every day from 5:00 AM to 11:00 PM, including holidays, so training fits your schedule — not the other way around.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         11. CTA BANNER
+    ============================================================= -->
+    <section aria-label="Call to action" class="py-24">
+      <div class="max-w-6xl mx-auto px-6 lg:px-10">
+        <div class="cta-banner rounded-3xl px-8 py-16 sm:px-16 text-center reveal reveal-zoom">
+          <h2 class="text-3xl sm:text-4xl lg:text-5xl font-black max-w-2xl mx-auto">Your strongest self is waiting. Let's build it.</h2>
+          <p class="mt-5 text-zinc-400 max-w-lg mx-auto">Start with a free trial class — no commitment, no pressure, just results.</p>
+          <a href="#contact" class="btn-primary inline-block mt-9 px-10 py-4 rounded-full">Claim Your Free Trial</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         12. CONTACT
+    ============================================================= -->
+    <section id="contact" aria-label="Contact us" class="py-24 bg-card/40 border-y border-border">
+      <div class="max-w-7xl mx-auto px-6 lg:px-10 grid lg:grid-cols-2 gap-14">
+        <!-- Info + Map -->
+        <div class="reveal reveal-left">
+          <p class="section-eyebrow">Get In Touch</p>
+          <h2 class="mt-4 text-3xl sm:text-4xl font-black">Visit, call, or write to us.</h2>
+          <p class="mt-5 text-zinc-400 leading-relaxed max-w-md">Our team responds within 24 hours. Drop by the gym for a full tour any day of the week.</p>
+
+          <ul class="mt-8 space-y-4 text-sm text-zinc-300">
+            <li class="flex items-center gap-3"><span class="text-accent">📍</span> 128 Iron Avenue, Los Angeles, CA 90015</li>
+            <li class="flex items-center gap-3"><span class="text-accent">📞</span> +1 (555) 010-2024</li>
+            <li class="flex items-center gap-3"><span class="text-accent">✉️</span> hello@powerhousefitness.com</li>
+          </ul>
+
+          <div class="mt-8 rounded-2xl overflow-hidden border border-border h-64">
+            <iframe
+              title="PowerHouse Fitness location map"
+              class="w-full h-full grayscale contrast-125"
+              loading="lazy"
+              src="https://www.google.com/maps?q=Los+Angeles&output=embed"
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="card rounded-2xl p-8 reveal reveal-right">
+          <form id="contact-form" novalidate>
+            <div class="mb-5">
+              <label for="contact-name" class="block text-xs uppercase tracking-widest text-zinc-500 mb-2">Full Name</label>
+              <input type="text" id="contact-name" name="name" class="form-input w-full px-4 py-3 rounded-xl" placeholder="John Doe" />
+            </div>
+            <div class="mb-5">
+              <label for="contact-email" class="block text-xs uppercase tracking-widest text-zinc-500 mb-2">Email Address</label>
+              <input type="email" id="contact-email" name="email" class="form-input w-full px-4 py-3 rounded-xl" placeholder="john@example.com" />
+            </div>
+            <div class="mb-5">
+              <label for="contact-message" class="block text-xs uppercase tracking-widest text-zinc-500 mb-2">Message</label>
+              <textarea id="contact-message" name="message" rows="4" class="form-input w-full px-4 py-3 rounded-xl resize-none" placeholder="Tell us about your goals..."></textarea>
+            </div>
+            <button type="submit" class="btn-primary w-full py-3.5 rounded-full">Send Message</button>
+            <p id="contact-status" class="hidden mt-4 text-sm"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================================================
+       FOOTER
+  ============================================================= -->
+  <footer class="pt-20 pb-8 border-t border-border">
+    <div class="max-w-7xl mx-auto px-6 lg:px-10">
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-10">
+        <!-- Logo + About -->
+        <div>
+          <a href="#home" class="flex items-center gap-2 text-xl font-bold tracking-tight">
+            <span class="w-9 h-9 rounded-lg bg-accent text-bg flex items-center justify-center font-black">P</span>
+            <span>POWER<span class="text-accent">HOUSE</span></span>
+          </a>
+          <p class="mt-4 text-sm text-zinc-500 leading-relaxed max-w-xs">Premium strength and performance training for people serious about their results.</p>
+        </div>
+
+        <!-- Quick Links -->
+        <div>
+          <h4 class="font-semibold mb-4 text-sm uppercase tracking-widest text-zinc-400">Quick Links</h4>
+          <ul class="space-y-3 text-sm text-zinc-500">
+            <li><a href="#home" class="hover:text-accent transition-colors">Home</a></li>
+            <li><a href="#programs" class="hover:text-accent transition-colors">Programs</a></li>
+            <li><a href="#trainers" class="hover:text-accent transition-colors">Trainers</a></li>
+            <li><a href="#pricing" class="hover:text-accent transition-colors">Pricing</a></li>
+            <li><a href="#contact" class="hover:text-accent transition-colors">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Social -->
+        <div>
+          <h4 class="font-semibold mb-4 text-sm uppercase tracking-widest text-zinc-400">Follow Us</h4>
+          <ul class="space-y-3 text-sm text-zinc-500">
+            <li><a href="#" class="hover:text-accent transition-colors">Instagram</a></li>
+            <li><a href="#" class="hover:text-accent transition-colors">YouTube</a></li>
+            <li><a href="#" class="hover:text-accent transition-colors">TikTok</a></li>
+            <li><a href="#" class="hover:text-accent transition-colors">Facebook</a></li>
+          </ul>
+        </div>
+
+        <!-- Newsletter -->
+        <div>
+          <h4 class="font-semibold mb-4 text-sm uppercase tracking-widest text-zinc-400">Newsletter</h4>
+          <p class="text-sm text-zinc-500 mb-4">Training tips and offers, straight to your inbox.</p>
+          <form id="newsletter-form" class="flex gap-2">
+            <label for="newsletter-email" class="sr-only">Email address</label>
+            <input type="email" id="newsletter-email" class="form-input w-full px-4 py-2.5 rounded-full text-sm" placeholder="Your email" />
+            <button type="submit" class="btn-primary px-5 py-2.5 rounded-full text-sm whitespace-nowrap">Join</button>
+          </form>
+          <p id="newsletter-status" class="hidden mt-3 text-xs text-accent"></p>
+        </div>
+      </div>
+
+      <div class="divider-fade my-10"></div>
+
+      <div class="flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-zinc-600">
+        <p>&copy; <span id="current-year"></span> PowerHouse Fitness. All rights reserved.</p>
+        <div class="flex gap-6">
+          <a href="#" class="hover:text-accent transition-colors">Privacy Policy</a>
+          <a href="#" class="hover:text-accent transition-colors">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============================================================
+       BACK TO TOP BUTTON
+  ============================================================= -->
+  <button id="back-to-top" aria-label="Back to top" class="fixed bottom-6 right-6 w-12 h-12 rounded-full bg-accent text-bg flex items-center justify-center shadow-lg z-40">
+    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 15l7-7 7 7"/></svg>
+  </button>
+
+  <!-- ============================================================
+       SCRIPTS
+  ============================================================= -->
+  <script src="script.js"></script>
+</body>
+</html>

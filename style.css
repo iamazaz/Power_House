@@ -1,0 +1,496 @@
+/* =========================================================
+   POWERHOUSE FITNESS — CUSTOM STYLESHEET
+   Luxury / Premium / Modern / Minimal Fitness Brand
+   ========================================================= */
+
+/* ---------------------------------------------------------
+   1. DESIGN TOKENS
+   --------------------------------------------------------- */
+:root {
+  --color-bg: #09090b;
+  --color-card: #18181b;
+  --color-border: #27272a;
+  --color-accent: #84cc16;
+  --color-accent-dim: #65a30d;
+  --color-white: #ffffff;
+  --color-muted: #a1a1aa;
+
+  --font-display: 'Outfit', sans-serif;
+
+  --transition-fast: 0.2s ease;
+  --transition-med: 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  --transition-slow: 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+* {
+  scroll-behavior: smooth;
+}
+
+html, body {
+  background-color: var(--color-bg);
+  font-family: var(--font-display);
+  overflow-x: hidden;
+  width: 100%;
+  max-width: 100vw;
+}
+
+::selection {
+  background-color: var(--color-accent);
+  color: #09090b;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-track { background: var(--color-bg); }
+::-webkit-scrollbar-thumb {
+  background: var(--color-accent-dim);
+  border-radius: 8px;
+}
+::-webkit-scrollbar-thumb:hover { background: var(--color-accent); }
+
+/* Focus visibility for accessibility */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 3px;
+}
+
+/* Respect reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* ---------------------------------------------------------
+   2. UTILITY / TYPOGRAPHY
+   --------------------------------------------------------- */
+.text-gradient {
+  background: linear-gradient(90deg, #84cc16 0%, #bef264 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.section-eyebrow {
+  letter-spacing: 0.3em;
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: var(--color-accent);
+  text-transform: uppercase;
+}
+
+/* ---------------------------------------------------------
+   3. NAVBAR — GLASSMORPHISM
+   --------------------------------------------------------- */
+#navbar {
+  background: rgba(9, 9, 11, 0.55);
+  backdrop-filter: blur(16px) saturate(150%);
+  -webkit-backdrop-filter: blur(16px) saturate(150%);
+  border-bottom: 1px solid rgba(39, 39, 42, 0.6);
+  transition: background var(--transition-fast), padding var(--transition-fast);
+}
+
+#navbar.scrolled {
+  background: rgba(9, 9, 11, 0.85);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.35);
+}
+
+.nav-link {
+  position: relative;
+  color: var(--color-muted);
+  transition: color var(--transition-fast);
+}
+.nav-link::after {
+  content: '';
+  position: absolute;
+  left: 0; bottom: -4px;
+  width: 0%;
+  height: 2px;
+  background: var(--color-accent);
+  transition: width var(--transition-fast);
+}
+.nav-link:hover { color: var(--color-white); }
+.nav-link:hover::after { width: 100%; }
+
+/* Mobile menu */
+#mobile-menu {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height var(--transition-med);
+}
+#mobile-menu.open {
+  max-height: 500px;
+}
+
+.hamburger-line {
+  transition: transform var(--transition-fast), opacity var(--transition-fast);
+}
+#hamburger-btn.open .line-1 { transform: translateY(7px) rotate(45deg); }
+#hamburger-btn.open .line-2 { opacity: 0; }
+#hamburger-btn.open .line-3 { transform: translateY(-7px) rotate(-45deg); }
+
+/* Scroll progress bar */
+#scroll-progress {
+  position: fixed;
+  top: 0; left: 0;
+  height: 3px;
+  width: 0%;
+  background: linear-gradient(90deg, var(--color-accent-dim), var(--color-accent));
+  z-index: 60;
+  transition: width 0.1s linear;
+}
+
+/* ---------------------------------------------------------
+   4. HERO
+   --------------------------------------------------------- */
+.hero-bg {
+  background-image: linear-gradient(180deg, rgba(9,9,11,0.55) 0%, rgba(9,9,11,0.75) 55%, rgba(9,9,11,1) 100%),
+    url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=2069&auto=format&fit=crop');
+  background-size: cover;
+  background-position: center;
+  animation: heroZoom 20s ease-in-out infinite alternate;
+}
+
+@keyframes heroZoom {
+  0% { background-size: 100%; }
+  100% { background-size: 112%; }
+}
+
+.floating-shape {
+  position: absolute;
+  border-radius: 9999px;
+  filter: blur(60px);
+  opacity: 0.35;
+  pointer-events: none;
+}
+
+.shape-1 {
+  background: var(--color-accent);
+  width: 380px; height: 380px;
+  top: -80px; left: -80px;
+  animation: floatSlow 9s ease-in-out infinite;
+}
+.shape-2 {
+  background: #65a30d;
+  width: 280px; height: 280px;
+  bottom: -60px; right: -60px;
+  animation: floatSlow 11s ease-in-out infinite reverse;
+}
+
+@keyframes floatSlow {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  50% { transform: translate(30px, -30px) scale(1.08); }
+}
+
+.scroll-indicator {
+  width: 26px;
+  height: 42px;
+  border: 2px solid rgba(255,255,255,0.5);
+  border-radius: 999px;
+  position: relative;
+}
+.scroll-indicator::before {
+  content: '';
+  position: absolute;
+  top: 8px; left: 50%;
+  width: 4px; height: 8px;
+  background: var(--color-accent);
+  border-radius: 999px;
+  transform: translateX(-50%);
+  animation: scrollDot 1.8s ease-in-out infinite;
+}
+@keyframes scrollDot {
+  0% { top: 8px; opacity: 1; }
+  70% { top: 24px; opacity: 0; }
+  100% { top: 24px; opacity: 0; }
+}
+
+.stat-float {
+  backdrop-filter: blur(10px);
+  background: rgba(24,24,27,0.6);
+  border: 1px solid var(--color-border);
+}
+
+/* ---------------------------------------------------------
+   5. REVEAL ANIMATIONS (Intersection Observer driven)
+   --------------------------------------------------------- */
+.reveal {
+  opacity: 0;
+  transition: opacity 0.9s cubic-bezier(0.16,1,0.3,1), transform 0.9s cubic-bezier(0.16,1,0.3,1);
+  will-change: transform, opacity;
+}
+.reveal-up { transform: translateY(48px); }
+.reveal-left { transform: translateX(-56px); }
+.reveal-right { transform: translateX(56px); }
+.reveal-zoom { transform: scale(0.88); }
+.reveal-scale { transform: scale(0.94); }
+
+.reveal.in-view {
+  opacity: 1;
+  transform: translate(0, 0) scale(1);
+}
+
+/* Stagger helper delays */
+.delay-1 { transition-delay: 0.08s; }
+.delay-2 { transition-delay: 0.16s; }
+.delay-3 { transition-delay: 0.24s; }
+.delay-4 { transition-delay: 0.32s; }
+
+/* ---------------------------------------------------------
+   6. CARDS / HOVER EFFECTS
+   --------------------------------------------------------- */
+.card {
+  background: var(--color-card);
+  border: 1px solid var(--color-border);
+  transition: transform var(--transition-med), box-shadow var(--transition-med), border-color var(--transition-med);
+}
+.card:hover {
+  transform: translateY(-8px);
+  border-color: rgba(132, 204, 22, 0.5);
+  box-shadow: 0 20px 45px -20px rgba(132, 204, 22, 0.25);
+}
+
+.card-glow {
+  position: relative;
+  isolation: isolate;
+}
+.card-glow::before {
+  content: '';
+  position: absolute;
+  inset: -1px;
+  border-radius: inherit;
+  background: linear-gradient(135deg, rgba(132,204,22,0.5), transparent 60%);
+  opacity: 0;
+  transition: opacity var(--transition-med);
+  z-index: -1;
+}
+.card-glow:hover::before { opacity: 1; }
+
+/* Brand logo hover */
+.brand-logo {
+  filter: grayscale(1) opacity(0.5);
+  transition: filter var(--transition-fast), transform var(--transition-fast);
+}
+.brand-logo:hover {
+  filter: grayscale(0) opacity(1);
+  transform: scale(1.08);
+}
+
+/* Program image zoom on hover */
+.program-media { overflow: hidden; }
+.program-media img {
+  transition: transform 0.7s cubic-bezier(0.16,1,0.3,1);
+}
+.program-card:hover .program-media img {
+  transform: scale(1.12);
+}
+
+/* Trainer card */
+.trainer-social {
+  transform: translateY(16px);
+  opacity: 0;
+  transition: all var(--transition-med);
+}
+.trainer-card:hover .trainer-social {
+  transform: translateY(0);
+  opacity: 1;
+}
+.trainer-media img {
+  transition: transform 0.6s ease, filter 0.6s ease;
+  filter: grayscale(0.3);
+}
+.trainer-card:hover .trainer-media img {
+  transform: scale(1.06);
+  filter: grayscale(0);
+}
+
+/* ---------------------------------------------------------
+   7. BUTTONS
+   --------------------------------------------------------- */
+.btn-primary {
+  position: relative;
+  overflow: hidden;
+  background: var(--color-accent);
+  color: #09090b;
+  font-weight: 600;
+  transition: transform var(--transition-fast), box-shadow var(--transition-fast), background var(--transition-fast);
+}
+.btn-primary:hover {
+  background: #a3e635;
+  transform: translateY(-2px);
+  box-shadow: 0 12px 30px -10px rgba(132, 204, 22, 0.55);
+}
+
+.btn-outline {
+  border: 1px solid rgba(255,255,255,0.25);
+  color: var(--color-white);
+  transition: all var(--transition-fast);
+}
+.btn-outline:hover {
+  border-color: var(--color-accent);
+  background: rgba(132, 204, 22, 0.08);
+}
+
+/* Ripple effect */
+.ripple {
+  position: absolute;
+  border-radius: 9999px;
+  background: rgba(255,255,255,0.5);
+  transform: scale(0);
+  animation: rippleAnim 0.6s linear;
+  pointer-events: none;
+}
+@keyframes rippleAnim {
+  to { transform: scale(3); opacity: 0; }
+}
+
+/* Back to top */
+#back-to-top {
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(12px);
+  transition: all var(--transition-fast);
+}
+#back-to-top.show {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+/* ---------------------------------------------------------
+   8. PRICING
+   --------------------------------------------------------- */
+.pricing-card.featured {
+  border: 1px solid var(--color-accent);
+  background: linear-gradient(180deg, rgba(132,204,22,0.08) 0%, var(--color-card) 30%);
+  transform: scale(1.04);
+}
+@media (max-width: 1024px) {
+  .pricing-card.featured { transform: scale(1); }
+}
+
+/* ---------------------------------------------------------
+   9. TESTIMONIALS SLIDER
+   --------------------------------------------------------- */
+#testimonial-track {
+  transition: transform var(--transition-slow);
+}
+.testimonial-dot {
+  width: 8px; height: 8px;
+  border-radius: 999px;
+  background: var(--color-border);
+  transition: all var(--transition-fast);
+  cursor: pointer;
+}
+.testimonial-dot.active {
+  width: 28px;
+  background: var(--color-accent);
+}
+
+/* ---------------------------------------------------------
+   10. FAQ ACCORDION
+   --------------------------------------------------------- */
+.faq-item .faq-icon {
+  transition: transform var(--transition-fast);
+}
+.faq-item.open .faq-icon {
+  transform: rotate(45deg);
+}
+.faq-answer {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height var(--transition-med), padding var(--transition-fast);
+}
+.faq-item.open .faq-answer {
+  max-height: 300px;
+}
+
+/* ---------------------------------------------------------
+   11. TRANSFORMATION SLIDER (before/after)
+   --------------------------------------------------------- */
+.compare-wrap {
+  position: relative;
+  overflow: hidden;
+  cursor: ew-resize;
+  user-select: none;
+}
+.compare-after {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  width: 50%;
+  border-right: 2px solid var(--color-accent);
+}
+.compare-after img {
+  position: absolute;
+  top: 0; left: 0;
+  height: 100%;
+  max-width: none;
+  width: var(--compare-img-width, 100%);
+}
+.compare-handle {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 44px; height: 44px;
+  border-radius: 999px;
+  background: var(--color-accent);
+  display: flex; align-items: center; justify-content: center;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.4);
+  pointer-events: none;
+}
+
+/* ---------------------------------------------------------
+   12. CTA BANNER
+   --------------------------------------------------------- */
+.cta-banner {
+  background: radial-gradient(circle at 20% 20%, rgba(132,204,22,0.25), transparent 55%),
+    radial-gradient(circle at 80% 80%, rgba(101,163,13,0.25), transparent 55%),
+    var(--color-card);
+  border: 1px solid var(--color-border);
+}
+
+/* ---------------------------------------------------------
+   13. FORM ELEMENTS
+   --------------------------------------------------------- */
+.form-input {
+  background: var(--color-bg);
+  border: 1px solid var(--color-border);
+  color: var(--color-white);
+  transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
+}
+.form-input:focus {
+  border-color: var(--color-accent);
+  box-shadow: 0 0 0 3px rgba(132, 204, 22, 0.15);
+  outline: none;
+}
+.form-input::placeholder { color: #71717a; }
+
+/* ---------------------------------------------------------
+   14. MISC
+   --------------------------------------------------------- */
+.divider-fade {
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--color-border), transparent);
+}
+
+.lazy-img {
+  opacity: 0;
+  transition: opacity 0.6s ease;
+}
+.lazy-img.loaded { opacity: 1; }
+
+.parallax-el {
+  will-change: transform;
+}
+
+@media (max-width: 640px) {
+  .hero-bg { animation: none; background-size: cover; }
+}
